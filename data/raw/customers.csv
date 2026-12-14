@@ -1,0 +1,501 @@
+customer_id,customer_name,region,segment,signup_date
+C0001,Customer 0001,Kampong Cham,Corporate,2025-05-28
+C0002,Customer 0002,Siem Reap,Small Business,2023-03-04
+C0003,Customer 0003,Kampong Cham,Small Business,2024-02-02
+C0004,Customer 0004,Battambang,Consumer,2024-04-03
+C0005,Customer 0005,Phnom Penh,Consumer,2025-03-08
+C0006,Customer 0006,Sihanoukville,Corporate,2023-05-10
+C0007,Customer 0007,Kampong Cham,Consumer,2024-03-10
+C0008,Customer 0008,Kampong Cham,Corporate,2023-06-02
+C0009,Customer 0009,Phnom Penh,Consumer,2025-02-26
+C0010,Customer 0010,Siem Reap,Consumer,2024-09-24
+C0011,Customer 0011,Phnom Penh,Consumer,2024-05-11
+C0012,Customer 0012,Sihanoukville,Corporate,2024-01-28
+C0013,Customer 0013,Battambang,Consumer,2023-06-03
+C0014,Customer 0014,Kampong Cham,Consumer,2025-07-10
+C0015,Customer 0015,Siem Reap,Consumer,2024-10-09
+C0016,Customer 0016,Phnom Penh,Consumer,2023-11-16
+C0017,Customer 0017,Siem Reap,Consumer,2024-02-18
+C0018,Customer 0018,Phnom Penh,Corporate,2024-12-27
+C0019,Customer 0019,Kampong Cham,Consumer,2024-12-20
+C0020,Customer 0020,Battambang,Corporate,2024-04-06
+C0021,Customer 0021,Kampong Cham,Small Business,2023-10-30
+C0022,Customer 0022,Phnom Penh,Consumer,2024-10-21
+C0023,Customer 0023,Sihanoukville,Consumer,2024-10-20
+C0024,Customer 0024,Sihanoukville,Consumer,2024-08-22
+C0025,Customer 0025,Kampong Cham,Consumer,2023-03-14
+C0026,Customer 0026,Phnom Penh,Consumer,2024-04-17
+C0027,Customer 0027,Siem Reap,Small Business,2024-09-05
+C0028,Customer 0028,Phnom Penh,Small Business,2025-08-08
+C0029,Customer 0029,Phnom Penh,Corporate,2024-06-09
+C0030,Customer 0030,Battambang,Consumer,2023-12-09
+C0031,Customer 0031,Battambang,Corporate,2024-07-09
+C0032,Customer 0032,Sihanoukville,Corporate,2023-06-27
+C0033,Customer 0033,Phnom Penh,Consumer,2023-04-01
+C0034,Customer 0034,Phnom Penh,Corporate,2024-11-09
+C0035,Customer 0035,Siem Reap,Consumer,2025-09-13
+C0036,Customer 0036,Phnom Penh,Consumer,2025-04-26
+C0037,Customer 0037,Phnom Penh,Consumer,2024-08-06
+C0038,Customer 0038,Siem Reap,Consumer,2023-02-10
+C0039,Customer 0039,Phnom Penh,Consumer,2025-09-14
+C0040,Customer 0040,Battambang,Corporate,2024-03-25
+C0041,Customer 0041,Siem Reap,Small Business,2023-10-17
+C0042,Customer 0042,Kampong Cham,Consumer,2025-06-11
+C0043,Customer 0043,Battambang,Corporate,2025-01-16
+C0044,Customer 0044,Phnom Penh,Small Business,2025-01-19
+C0045,Customer 0045,Kampong Cham,Consumer,2023-10-05
+C0046,Customer 0046,Kampong Cham,Consumer,2025-09-18
+C0047,Customer 0047,Phnom Penh,Consumer,2024-03-28
+C0048,Customer 0048,Phnom Penh,Consumer,2024-06-15
+C0049,Customer 0049,Battambang,Corporate,2025-01-20
+C0050,Customer 0050,Phnom Penh,Consumer,2024-10-21
+C0051,Customer 0051,Phnom Penh,Consumer,2023-06-22
+C0052,Customer 0052,Phnom Penh,Consumer,2023-10-30
+C0053,Customer 0053,Kampong Cham,Consumer,2023-12-28
+C0054,Customer 0054,Battambang,Small Business,2025-08-05
+C0055,Customer 0055,Battambang,Consumer,2024-12-15
+C0056,Customer 0056,Kampong Cham,Consumer,2024-01-02
+C0057,Customer 0057,Siem Reap,Consumer,2025-01-04
+C0058,Customer 0058,Siem Reap,Consumer,2025-01-08
+C0059,Customer 0059,Phnom Penh,Consumer,2024-01-30
+C0060,Customer 0060,Phnom Penh,Consumer,2024-02-08
+C0061,Customer 0061,Battambang,Consumer,2025-06-13
+C0062,Customer 0062,Siem Reap,Consumer,2024-07-15
+C0063,Customer 0063,Siem Reap,Corporate,2023-05-30
+C0064,Customer 0064,Kampong Cham,Corporate,2024-12-20
+C0065,Customer 0065,Battambang,Corporate,2024-08-12
+C0066,Customer 0066,Siem Reap,Corporate,2024-05-23
+C0067,Customer 0067,Siem Reap,Corporate,2024-12-26
+C0068,Customer 0068,Phnom Penh,Consumer,2025-06-26
+C0069,Customer 0069,Phnom Penh,Consumer,2023-11-27
+C0070,Customer 0070,Siem Reap,Consumer,2024-02-24
+C0071,Customer 0071,Phnom Penh,Consumer,2023-07-09
+C0072,Customer 0072,Phnom Penh,Corporate,2024-10-09
+C0073,Customer 0073,Kampong Cham,Consumer,2024-02-07
+C0074,Customer 0074,Phnom Penh,Corporate,2023-12-09
+C0075,Customer 0075,Phnom Penh,Small Business,2024-11-27
+C0076,Customer 0076,Phnom Penh,Consumer,2024-02-13
+C0077,Customer 0077,Phnom Penh,Small Business,2024-04-09
+C0078,Customer 0078,Battambang,Consumer,2024-03-16
+C0079,Customer 0079,Siem Reap,Small Business,2023-09-16
+C0080,Customer 0080,Kampong Cham,Consumer,2023-05-06
+C0081,Customer 0081,Battambang,Consumer,2025-04-07
+C0082,Customer 0082,Phnom Penh,Consumer,2023-04-02
+C0083,Customer 0083,Kampong Cham,Consumer,2023-11-21
+C0084,Customer 0084,Phnom Penh,Consumer,2024-10-29
+C0085,Customer 0085,Phnom Penh,Small Business,2023-05-12
+C0086,Customer 0086,Phnom Penh,Corporate,2024-10-17
+C0087,Customer 0087,Battambang,Consumer,2025-01-03
+C0088,Customer 0088,Siem Reap,Consumer,2024-10-24
+C0089,Customer 0089,Phnom Penh,Consumer,2023-11-02
+C0090,Customer 0090,Siem Reap,Consumer,2023-01-20
+C0091,Customer 0091,Phnom Penh,Small Business,2025-06-06
+C0092,Customer 0092,Battambang,Consumer,2023-11-23
+C0093,Customer 0093,Siem Reap,Consumer,2025-03-16
+C0094,Customer 0094,Phnom Penh,Consumer,2023-07-17
+C0095,Customer 0095,Phnom Penh,Consumer,2023-06-12
+C0096,Customer 0096,Battambang,Consumer,2025-02-17
+C0097,Customer 0097,Phnom Penh,Corporate,2025-07-28
+C0098,Customer 0098,Phnom Penh,Corporate,2025-05-10
+C0099,Customer 0099,Phnom Penh,Small Business,2025-01-21
+C0100,Customer 0100,Sihanoukville,Corporate,2023-09-04
+C0101,Customer 0101,Sihanoukville,Consumer,2025-07-02
+C0102,Customer 0102,Battambang,Corporate,2024-10-29
+C0103,Customer 0103,Phnom Penh,Small Business,2023-06-22
+C0104,Customer 0104,Sihanoukville,Corporate,2023-05-10
+C0105,Customer 0105,Kampong Cham,Small Business,2025-05-21
+C0106,Customer 0106,Battambang,Corporate,2023-10-03
+C0107,Customer 0107,Siem Reap,Small Business,2025-02-04
+C0108,Customer 0108,Phnom Penh,Consumer,2023-05-19
+C0109,Customer 0109,Phnom Penh,Corporate,2023-10-08
+C0110,Customer 0110,Sihanoukville,Consumer,2023-10-11
+C0111,Customer 0111,Siem Reap,Consumer,2023-10-09
+C0112,Customer 0112,Phnom Penh,Corporate,2024-11-05
+C0113,Customer 0113,Phnom Penh,Small Business,2025-07-03
+C0114,Customer 0114,Siem Reap,Small Business,2025-06-29
+C0115,Customer 0115,Phnom Penh,Consumer,2025-01-11
+C0116,Customer 0116,Kampong Cham,Corporate,2023-07-22
+C0117,Customer 0117,Kampong Cham,Corporate,2025-08-18
+C0118,Customer 0118,Battambang,Consumer,2024-06-26
+C0119,Customer 0119,Siem Reap,Consumer,2024-06-29
+C0120,Customer 0120,Battambang,Consumer,2024-12-02
+C0121,Customer 0121,Siem Reap,Corporate,2025-02-08
+C0122,Customer 0122,Battambang,Consumer,2025-08-10
+C0123,Customer 0123,Phnom Penh,Small Business,2024-08-05
+C0124,Customer 0124,Phnom Penh,Consumer,2024-09-02
+C0125,Customer 0125,Phnom Penh,Small Business,2025-01-15
+C0126,Customer 0126,Siem Reap,Consumer,2023-09-13
+C0127,Customer 0127,Phnom Penh,Corporate,2023-11-04
+C0128,Customer 0128,Phnom Penh,Consumer,2024-09-17
+C0129,Customer 0129,Phnom Penh,Consumer,2023-03-06
+C0130,Customer 0130,Siem Reap,Corporate,2023-11-17
+C0131,Customer 0131,Phnom Penh,Small Business,2024-12-18
+C0132,Customer 0132,Sihanoukville,Corporate,2025-09-03
+C0133,Customer 0133,Siem Reap,Consumer,2024-06-03
+C0134,Customer 0134,Phnom Penh,Consumer,2024-02-04
+C0135,Customer 0135,Siem Reap,Consumer,2024-03-16
+C0136,Customer 0136,Phnom Penh,Consumer,2024-11-16
+C0137,Customer 0137,Sihanoukville,Corporate,2024-06-28
+C0138,Customer 0138,Siem Reap,Corporate,2023-01-24
+C0139,Customer 0139,Kampong Cham,Corporate,2024-06-23
+C0140,Customer 0140,Phnom Penh,Small Business,2024-02-05
+C0141,Customer 0141,Siem Reap,Corporate,2024-12-01
+C0142,Customer 0142,Siem Reap,Corporate,2025-05-25
+C0143,Customer 0143,Sihanoukville,Consumer,2025-08-20
+C0144,Customer 0144,Siem Reap,Consumer,2024-09-02
+C0145,Customer 0145,Siem Reap,Corporate,2023-12-29
+C0146,Customer 0146,Phnom Penh,Small Business,2024-03-19
+C0147,Customer 0147,Phnom Penh,Consumer,2023-06-26
+C0148,Customer 0148,Siem Reap,Consumer,2025-07-24
+C0149,Customer 0149,Siem Reap,Corporate,2025-04-27
+C0150,Customer 0150,Phnom Penh,Consumer,2025-05-03
+C0151,Customer 0151,Kampong Cham,Consumer,2023-11-25
+C0152,Customer 0152,Sihanoukville,Small Business,2023-11-19
+C0153,Customer 0153,Phnom Penh,Corporate,2025-05-06
+C0154,Customer 0154,Siem Reap,Consumer,2024-06-28
+C0155,Customer 0155,Phnom Penh,Small Business,2024-12-05
+C0156,Customer 0156,Battambang,Consumer,2024-05-04
+C0157,Customer 0157,Phnom Penh,Small Business,2024-03-18
+C0158,Customer 0158,Battambang,Consumer,2024-09-24
+C0159,Customer 0159,Battambang,Consumer,2025-03-23
+C0160,Customer 0160,Kampong Cham,Consumer,2023-12-01
+C0161,Customer 0161,Phnom Penh,Consumer,2025-03-20
+C0162,Customer 0162,Sihanoukville,Small Business,2023-09-02
+C0163,Customer 0163,Phnom Penh,Consumer,2024-02-07
+C0164,Customer 0164,Phnom Penh,Consumer,2025-07-01
+C0165,Customer 0165,Siem Reap,Consumer,2025-08-12
+C0166,Customer 0166,Phnom Penh,Corporate,2025-07-12
+C0167,Customer 0167,Kampong Cham,Corporate,2023-11-13
+C0168,Customer 0168,Kampong Cham,Small Business,2025-04-23
+C0169,Customer 0169,Phnom Penh,Consumer,2025-07-25
+C0170,Customer 0170,Sihanoukville,Consumer,2025-09-05
+C0171,Customer 0171,Phnom Penh,Consumer,2023-01-21
+C0172,Customer 0172,Siem Reap,Consumer,2025-01-14
+C0173,Customer 0173,Phnom Penh,Small Business,2025-09-23
+C0174,Customer 0174,Sihanoukville,Corporate,2025-02-03
+C0175,Customer 0175,Phnom Penh,Consumer,2023-08-22
+C0176,Customer 0176,Phnom Penh,Consumer,2025-02-01
+C0177,Customer 0177,Siem Reap,Small Business,2023-04-16
+C0178,Customer 0178,Sihanoukville,Consumer,2024-04-25
+C0179,Customer 0179,Sihanoukville,Consumer,2024-09-18
+C0180,Customer 0180,Battambang,Consumer,2024-04-01
+C0181,Customer 0181,Sihanoukville,Consumer,2024-11-30
+C0182,Customer 0182,Sihanoukville,Consumer,2023-08-29
+C0183,Customer 0183,Siem Reap,Consumer,2024-08-29
+C0184,Customer 0184,Phnom Penh,Consumer,2024-10-06
+C0185,Customer 0185,Kampong Cham,Corporate,2024-09-25
+C0186,Customer 0186,Battambang,Consumer,2023-10-17
+C0187,Customer 0187,Phnom Penh,Consumer,2023-11-02
+C0188,Customer 0188,Phnom Penh,Small Business,2023-09-15
+C0189,Customer 0189,Battambang,Corporate,2024-04-06
+C0190,Customer 0190,Phnom Penh,Consumer,2024-08-08
+C0191,Customer 0191,Sihanoukville,Consumer,2023-12-29
+C0192,Customer 0192,Phnom Penh,Small Business,2024-02-14
+C0193,Customer 0193,Phnom Penh,Consumer,2023-10-14
+C0194,Customer 0194,Kampong Cham,Consumer,2023-08-07
+C0195,Customer 0195,Phnom Penh,Small Business,2024-10-19
+C0196,Customer 0196,Phnom Penh,Consumer,2025-03-27
+C0197,Customer 0197,Siem Reap,Corporate,2023-10-18
+C0198,Customer 0198,Kampong Cham,Consumer,2025-05-10
+C0199,Customer 0199,Phnom Penh,Corporate,2024-07-24
+C0200,Customer 0200,Phnom Penh,Consumer,2023-06-17
+C0201,Customer 0201,Kampong Cham,Consumer,2024-01-01
+C0202,Customer 0202,Sihanoukville,Consumer,2023-01-08
+C0203,Customer 0203,Siem Reap,Consumer,2023-02-09
+C0204,Customer 0204,Phnom Penh,Small Business,2023-12-03
+C0205,Customer 0205,Phnom Penh,Consumer,2024-03-30
+C0206,Customer 0206,Phnom Penh,Consumer,2025-03-08
+C0207,Customer 0207,Phnom Penh,Corporate,2023-05-15
+C0208,Customer 0208,Battambang,Corporate,2025-04-19
+C0209,Customer 0209,Phnom Penh,Consumer,2023-08-23
+C0210,Customer 0210,Siem Reap,Consumer,2023-05-19
+C0211,Customer 0211,Battambang,Small Business,2024-11-30
+C0212,Customer 0212,Siem Reap,Corporate,2025-02-13
+C0213,Customer 0213,Phnom Penh,Corporate,2024-08-27
+C0214,Customer 0214,Kampong Cham,Small Business,2023-04-26
+C0215,Customer 0215,Battambang,Corporate,2023-04-26
+C0216,Customer 0216,Battambang,Consumer,2024-01-26
+C0217,Customer 0217,Phnom Penh,Consumer,2024-03-26
+C0218,Customer 0218,Phnom Penh,Consumer,2025-09-25
+C0219,Customer 0219,Sihanoukville,Corporate,2023-10-14
+C0220,Customer 0220,Phnom Penh,Small Business,2023-07-12
+C0221,Customer 0221,Phnom Penh,Consumer,2025-08-03
+C0222,Customer 0222,Siem Reap,Consumer,2023-06-03
+C0223,Customer 0223,Battambang,Consumer,2023-01-27
+C0224,Customer 0224,Sihanoukville,Small Business,2024-02-27
+C0225,Customer 0225,Phnom Penh,Consumer,2024-02-06
+C0226,Customer 0226,Sihanoukville,Consumer,2024-09-11
+C0227,Customer 0227,Phnom Penh,Consumer,2025-05-27
+C0228,Customer 0228,Siem Reap,Consumer,2025-07-21
+C0229,Customer 0229,Battambang,Consumer,2023-10-17
+C0230,Customer 0230,Phnom Penh,Consumer,2025-09-07
+C0231,Customer 0231,Phnom Penh,Consumer,2024-09-24
+C0232,Customer 0232,Phnom Penh,Consumer,2023-03-11
+C0233,Customer 0233,Sihanoukville,Consumer,2025-07-27
+C0234,Customer 0234,Siem Reap,Consumer,2023-05-18
+C0235,Customer 0235,Sihanoukville,Consumer,2024-08-11
+C0236,Customer 0236,Kampong Cham,Corporate,2025-03-01
+C0237,Customer 0237,Siem Reap,Consumer,2023-09-07
+C0238,Customer 0238,Kampong Cham,Consumer,2023-09-28
+C0239,Customer 0239,Phnom Penh,Consumer,2024-04-21
+C0240,Customer 0240,Phnom Penh,Consumer,2025-06-03
+C0241,Customer 0241,Kampong Cham,Consumer,2023-08-12
+C0242,Customer 0242,Kampong Cham,Consumer,2024-10-25
+C0243,Customer 0243,Phnom Penh,Small Business,2024-03-28
+C0244,Customer 0244,Siem Reap,Consumer,2023-04-22
+C0245,Customer 0245,Battambang,Consumer,2024-12-11
+C0246,Customer 0246,Kampong Cham,Consumer,2025-04-12
+C0247,Customer 0247,Battambang,Consumer,2024-07-29
+C0248,Customer 0248,Phnom Penh,Consumer,2023-06-26
+C0249,Customer 0249,Phnom Penh,Corporate,2023-06-05
+C0250,Customer 0250,Siem Reap,Corporate,2024-02-28
+C0251,Customer 0251,Battambang,Consumer,2024-05-21
+C0252,Customer 0252,Kampong Cham,Consumer,2024-07-06
+C0253,Customer 0253,Siem Reap,Consumer,2023-09-01
+C0254,Customer 0254,Phnom Penh,Consumer,2024-05-15
+C0255,Customer 0255,Phnom Penh,Corporate,2023-10-23
+C0256,Customer 0256,Battambang,Consumer,2024-11-17
+C0257,Customer 0257,Kampong Cham,Consumer,2025-03-07
+C0258,Customer 0258,Phnom Penh,Small Business,2024-10-14
+C0259,Customer 0259,Phnom Penh,Consumer,2023-01-02
+C0260,Customer 0260,Siem Reap,Consumer,2025-09-19
+C0261,Customer 0261,Phnom Penh,Corporate,2023-01-24
+C0262,Customer 0262,Kampong Cham,Consumer,2025-09-26
+C0263,Customer 0263,Phnom Penh,Consumer,2023-02-01
+C0264,Customer 0264,Phnom Penh,Consumer,2024-05-31
+C0265,Customer 0265,Sihanoukville,Small Business,2023-04-16
+C0266,Customer 0266,Phnom Penh,Consumer,2023-04-06
+C0267,Customer 0267,Phnom Penh,Consumer,2024-11-14
+C0268,Customer 0268,Phnom Penh,Consumer,2024-12-28
+C0269,Customer 0269,Phnom Penh,Consumer,2023-04-29
+C0270,Customer 0270,Phnom Penh,Corporate,2025-09-03
+C0271,Customer 0271,Phnom Penh,Consumer,2023-11-17
+C0272,Customer 0272,Phnom Penh,Consumer,2023-11-15
+C0273,Customer 0273,Phnom Penh,Consumer,2023-10-24
+C0274,Customer 0274,Siem Reap,Corporate,2024-04-06
+C0275,Customer 0275,Battambang,Consumer,2023-06-27
+C0276,Customer 0276,Phnom Penh,Small Business,2024-02-29
+C0277,Customer 0277,Phnom Penh,Consumer,2023-07-29
+C0278,Customer 0278,Siem Reap,Consumer,2023-02-21
+C0279,Customer 0279,Kampong Cham,Corporate,2024-01-04
+C0280,Customer 0280,Kampong Cham,Small Business,2024-11-03
+C0281,Customer 0281,Phnom Penh,Consumer,2025-02-02
+C0282,Customer 0282,Phnom Penh,Small Business,2023-12-20
+C0283,Customer 0283,Phnom Penh,Consumer,2023-11-20
+C0284,Customer 0284,Phnom Penh,Consumer,2025-02-26
+C0285,Customer 0285,Siem Reap,Small Business,2024-11-12
+C0286,Customer 0286,Phnom Penh,Consumer,2025-04-12
+C0287,Customer 0287,Phnom Penh,Corporate,2025-06-25
+C0288,Customer 0288,Phnom Penh,Consumer,2025-04-01
+C0289,Customer 0289,Siem Reap,Corporate,2025-07-25
+C0290,Customer 0290,Phnom Penh,Consumer,2024-02-21
+C0291,Customer 0291,Kampong Cham,Consumer,2024-01-30
+C0292,Customer 0292,Phnom Penh,Consumer,2023-11-18
+C0293,Customer 0293,Sihanoukville,Consumer,2023-08-24
+C0294,Customer 0294,Phnom Penh,Consumer,2025-01-18
+C0295,Customer 0295,Kampong Cham,Consumer,2024-12-15
+C0296,Customer 0296,Sihanoukville,Consumer,2025-03-12
+C0297,Customer 0297,Sihanoukville,Consumer,2023-06-17
+C0298,Customer 0298,Kampong Cham,Consumer,2024-05-06
+C0299,Customer 0299,Kampong Cham,Corporate,2023-08-10
+C0300,Customer 0300,Battambang,Corporate,2025-06-12
+C0301,Customer 0301,Kampong Cham,Corporate,2023-09-25
+C0302,Customer 0302,Phnom Penh,Consumer,2023-05-24
+C0303,Customer 0303,Siem Reap,Small Business,2024-07-23
+C0304,Customer 0304,Siem Reap,Consumer,2025-05-29
+C0305,Customer 0305,Kampong Cham,Consumer,2025-07-04
+C0306,Customer 0306,Siem Reap,Consumer,2023-04-07
+C0307,Customer 0307,Phnom Penh,Corporate,2023-11-22
+C0308,Customer 0308,Battambang,Consumer,2023-06-03
+C0309,Customer 0309,Phnom Penh,Consumer,2023-11-04
+C0310,Customer 0310,Phnom Penh,Small Business,2024-06-17
+C0311,Customer 0311,Siem Reap,Consumer,2023-10-08
+C0312,Customer 0312,Phnom Penh,Consumer,2023-03-09
+C0313,Customer 0313,Phnom Penh,Small Business,2024-05-25
+C0314,Customer 0314,Phnom Penh,Consumer,2023-02-22
+C0315,Customer 0315,Phnom Penh,Consumer,2023-08-15
+C0316,Customer 0316,Phnom Penh,Small Business,2023-01-01
+C0317,Customer 0317,Phnom Penh,Small Business,2023-03-28
+C0318,Customer 0318,Battambang,Consumer,2024-03-12
+C0319,Customer 0319,Phnom Penh,Corporate,2025-04-30
+C0320,Customer 0320,Sihanoukville,Consumer,2025-02-13
+C0321,Customer 0321,Sihanoukville,Consumer,2023-04-09
+C0322,Customer 0322,Siem Reap,Consumer,2023-02-04
+C0323,Customer 0323,Phnom Penh,Consumer,2023-12-05
+C0324,Customer 0324,Siem Reap,Corporate,2024-10-14
+C0325,Customer 0325,Kampong Cham,Corporate,2025-01-16
+C0326,Customer 0326,Battambang,Consumer,2025-04-03
+C0327,Customer 0327,Kampong Cham,Consumer,2023-12-09
+C0328,Customer 0328,Siem Reap,Consumer,2023-06-18
+C0329,Customer 0329,Battambang,Small Business,2023-01-27
+C0330,Customer 0330,Phnom Penh,Consumer,2023-05-27
+C0331,Customer 0331,Battambang,Consumer,2023-03-07
+C0332,Customer 0332,Phnom Penh,Consumer,2025-05-10
+C0333,Customer 0333,Battambang,Consumer,2023-09-26
+C0334,Customer 0334,Kampong Cham,Corporate,2025-04-03
+C0335,Customer 0335,Phnom Penh,Corporate,2024-07-07
+C0336,Customer 0336,Battambang,Consumer,2024-06-22
+C0337,Customer 0337,Phnom Penh,Corporate,2024-03-30
+C0338,Customer 0338,Battambang,Small Business,2025-03-30
+C0339,Customer 0339,Phnom Penh,Consumer,2023-02-13
+C0340,Customer 0340,Sihanoukville,Consumer,2023-04-03
+C0341,Customer 0341,Phnom Penh,Consumer,2024-02-28
+C0342,Customer 0342,Sihanoukville,Corporate,2024-01-30
+C0343,Customer 0343,Kampong Cham,Consumer,2024-06-29
+C0344,Customer 0344,Siem Reap,Consumer,2025-01-07
+C0345,Customer 0345,Kampong Cham,Consumer,2024-08-10
+C0346,Customer 0346,Kampong Cham,Small Business,2023-09-15
+C0347,Customer 0347,Sihanoukville,Consumer,2023-11-24
+C0348,Customer 0348,Phnom Penh,Corporate,2025-01-22
+C0349,Customer 0349,Siem Reap,Consumer,2023-07-21
+C0350,Customer 0350,Phnom Penh,Small Business,2024-05-19
+C0351,Customer 0351,Battambang,Consumer,2024-06-22
+C0352,Customer 0352,Phnom Penh,Consumer,2025-01-20
+C0353,Customer 0353,Siem Reap,Small Business,2024-12-15
+C0354,Customer 0354,Siem Reap,Small Business,2024-04-09
+C0355,Customer 0355,Siem Reap,Consumer,2023-11-06
+C0356,Customer 0356,Siem Reap,Consumer,2024-01-03
+C0357,Customer 0357,Kampong Cham,Corporate,2024-02-16
+C0358,Customer 0358,Kampong Cham,Small Business,2023-08-08
+C0359,Customer 0359,Siem Reap,Consumer,2024-09-17
+C0360,Customer 0360,Siem Reap,Consumer,2023-07-28
+C0361,Customer 0361,Sihanoukville,Corporate,2024-10-10
+C0362,Customer 0362,Phnom Penh,Corporate,2025-01-21
+C0363,Customer 0363,Phnom Penh,Corporate,2025-08-19
+C0364,Customer 0364,Phnom Penh,Consumer,2023-04-29
+C0365,Customer 0365,Battambang,Consumer,2025-01-29
+C0366,Customer 0366,Phnom Penh,Small Business,2023-03-27
+C0367,Customer 0367,Kampong Cham,Small Business,2023-12-04
+C0368,Customer 0368,Battambang,Corporate,2023-06-26
+C0369,Customer 0369,Phnom Penh,Consumer,2023-06-12
+C0370,Customer 0370,Sihanoukville,Consumer,2023-06-25
+C0371,Customer 0371,Kampong Cham,Corporate,2023-02-13
+C0372,Customer 0372,Phnom Penh,Consumer,2025-04-03
+C0373,Customer 0373,Phnom Penh,Small Business,2023-03-03
+C0374,Customer 0374,Phnom Penh,Consumer,2024-02-03
+C0375,Customer 0375,Phnom Penh,Corporate,2024-11-30
+C0376,Customer 0376,Phnom Penh,Small Business,2025-09-17
+C0377,Customer 0377,Sihanoukville,Consumer,2025-05-03
+C0378,Customer 0378,Siem Reap,Consumer,2023-05-18
+C0379,Customer 0379,Phnom Penh,Consumer,2025-09-14
+C0380,Customer 0380,Battambang,Consumer,2024-10-15
+C0381,Customer 0381,Siem Reap,Consumer,2023-06-29
+C0382,Customer 0382,Sihanoukville,Consumer,2024-03-24
+C0383,Customer 0383,Kampong Cham,Small Business,2025-07-06
+C0384,Customer 0384,Siem Reap,Consumer,2024-01-28
+C0385,Customer 0385,Phnom Penh,Consumer,2023-07-03
+C0386,Customer 0386,Sihanoukville,Consumer,2025-05-25
+C0387,Customer 0387,Battambang,Consumer,2025-08-10
+C0388,Customer 0388,Sihanoukville,Consumer,2025-09-02
+C0389,Customer 0389,Phnom Penh,Consumer,2025-08-13
+C0390,Customer 0390,Kampong Cham,Corporate,2025-05-22
+C0391,Customer 0391,Battambang,Consumer,2024-03-30
+C0392,Customer 0392,Phnom Penh,Small Business,2023-07-12
+C0393,Customer 0393,Siem Reap,Consumer,2024-09-09
+C0394,Customer 0394,Battambang,Consumer,2023-08-09
+C0395,Customer 0395,Phnom Penh,Corporate,2024-04-18
+C0396,Customer 0396,Siem Reap,Small Business,2024-10-18
+C0397,Customer 0397,Kampong Cham,Consumer,2025-08-04
+C0398,Customer 0398,Phnom Penh,Consumer,2023-10-17
+C0399,Customer 0399,Siem Reap,Consumer,2023-09-09
+C0400,Customer 0400,Siem Reap,Consumer,2025-01-04
+C0401,Customer 0401,Phnom Penh,Consumer,2023-01-07
+C0402,Customer 0402,Sihanoukville,Consumer,2024-07-20
+C0403,Customer 0403,Kampong Cham,Consumer,2025-01-15
+C0404,Customer 0404,Phnom Penh,Consumer,2024-07-04
+C0405,Customer 0405,Sihanoukville,Small Business,2024-01-19
+C0406,Customer 0406,Kampong Cham,Corporate,2025-04-08
+C0407,Customer 0407,Phnom Penh,Consumer,2024-01-07
+C0408,Customer 0408,Kampong Cham,Consumer,2024-12-11
+C0409,Customer 0409,Phnom Penh,Consumer,2024-04-09
+C0410,Customer 0410,Sihanoukville,Consumer,2023-01-27
+C0411,Customer 0411,Battambang,Corporate,2024-06-14
+C0412,Customer 0412,Battambang,Small Business,2023-02-19
+C0413,Customer 0413,Phnom Penh,Small Business,2025-07-19
+C0414,Customer 0414,Sihanoukville,Small Business,2024-08-24
+C0415,Customer 0415,Phnom Penh,Small Business,2024-01-08
+C0416,Customer 0416,Phnom Penh,Small Business,2024-05-01
+C0417,Customer 0417,Phnom Penh,Consumer,2024-09-11
+C0418,Customer 0418,Kampong Cham,Consumer,2023-09-18
+C0419,Customer 0419,Phnom Penh,Consumer,2023-10-16
+C0420,Customer 0420,Sihanoukville,Consumer,2024-02-23
+C0421,Customer 0421,Battambang,Consumer,2023-09-16
+C0422,Customer 0422,Phnom Penh,Corporate,2025-01-27
+C0423,Customer 0423,Phnom Penh,Consumer,2023-04-14
+C0424,Customer 0424,Phnom Penh,Consumer,2025-04-06
+C0425,Customer 0425,Battambang,Consumer,2023-12-15
+C0426,Customer 0426,Kampong Cham,Consumer,2024-07-15
+C0427,Customer 0427,Phnom Penh,Consumer,2023-06-07
+C0428,Customer 0428,Kampong Cham,Small Business,2024-01-21
+C0429,Customer 0429,Phnom Penh,Consumer,2025-01-24
+C0430,Customer 0430,Kampong Cham,Corporate,2023-09-28
+C0431,Customer 0431,Sihanoukville,Consumer,2023-05-13
+C0432,Customer 0432,Kampong Cham,Consumer,2024-06-05
+C0433,Customer 0433,Battambang,Consumer,2023-06-12
+C0434,Customer 0434,Kampong Cham,Corporate,2023-11-11
+C0435,Customer 0435,Phnom Penh,Corporate,2024-03-26
+C0436,Customer 0436,Phnom Penh,Consumer,2024-07-18
+C0437,Customer 0437,Phnom Penh,Small Business,2024-10-01
+C0438,Customer 0438,Siem Reap,Consumer,2024-11-07
+C0439,Customer 0439,Battambang,Small Business,2025-04-24
+C0440,Customer 0440,Battambang,Consumer,2023-03-08
+C0441,Customer 0441,Kampong Cham,Consumer,2023-12-29
+C0442,Customer 0442,Phnom Penh,Corporate,2023-01-02
+C0443,Customer 0443,Battambang,Consumer,2023-01-10
+C0444,Customer 0444,Phnom Penh,Consumer,2023-08-01
+C0445,Customer 0445,Phnom Penh,Consumer,2024-08-21
+C0446,Customer 0446,Battambang,Consumer,2025-06-13
+C0447,Customer 0447,Sihanoukville,Corporate,2025-02-12
+C0448,Customer 0448,Battambang,Small Business,2024-10-08
+C0449,Customer 0449,Phnom Penh,Small Business,2025-02-17
+C0450,Customer 0450,Battambang,Consumer,2023-06-21
+C0451,Customer 0451,Phnom Penh,Consumer,2025-04-19
+C0452,Customer 0452,Sihanoukville,Consumer,2025-06-09
+C0453,Customer 0453,Battambang,Consumer,2023-04-06
+C0454,Customer 0454,Phnom Penh,Consumer,2024-04-14
+C0455,Customer 0455,Phnom Penh,Small Business,2025-04-10
+C0456,Customer 0456,Phnom Penh,Small Business,2024-04-21
+C0457,Customer 0457,Sihanoukville,Corporate,2025-04-20
+C0458,Customer 0458,Siem Reap,Consumer,2025-07-24
+C0459,Customer 0459,Kampong Cham,Consumer,2024-04-19
+C0460,Customer 0460,Battambang,Consumer,2023-03-01
+C0461,Customer 0461,Siem Reap,Consumer,2023-12-07
+C0462,Customer 0462,Phnom Penh,Consumer,2023-08-04
+C0463,Customer 0463,Sihanoukville,Consumer,2024-04-19
+C0464,Customer 0464,Phnom Penh,Consumer,2024-08-08
+C0465,Customer 0465,Siem Reap,Small Business,2024-04-08
+C0466,Customer 0466,Battambang,Consumer,2023-07-15
+C0467,Customer 0467,Battambang,Small Business,2023-10-29
+C0468,Customer 0468,Sihanoukville,Consumer,2024-11-10
+C0469,Customer 0469,Phnom Penh,Consumer,2023-01-27
+C0470,Customer 0470,Siem Reap,Consumer,2023-08-03
+C0471,Customer 0471,Phnom Penh,Consumer,2025-06-11
+C0472,Customer 0472,Siem Reap,Consumer,2023-04-10
+C0473,Customer 0473,Phnom Penh,Consumer,2024-02-19
+C0474,Customer 0474,Phnom Penh,Small Business,2023-07-26
+C0475,Customer 0475,Phnom Penh,Consumer,2023-04-15
+C0476,Customer 0476,Phnom Penh,Consumer,2024-02-27
+C0477,Customer 0477,Siem Reap,Consumer,2024-06-05
+C0478,Customer 0478,Battambang,Consumer,2023-06-26
+C0479,Customer 0479,Battambang,Consumer,2023-03-19
+C0480,Customer 0480,Phnom Penh,Consumer,2023-05-15
+C0481,Customer 0481,Phnom Penh,Small Business,2024-10-13
+C0482,Customer 0482,Phnom Penh,Corporate,2025-05-10
+C0483,Customer 0483,Siem Reap,Corporate,2023-06-30
+C0484,Customer 0484,Phnom Penh,Consumer,2023-11-17
+C0485,Customer 0485,Phnom Penh,Consumer,2023-12-10
+C0486,Customer 0486,Phnom Penh,Small Business,2023-12-27
+C0487,Customer 0487,Siem Reap,Consumer,2023-09-02
+C0488,Customer 0488,Phnom Penh,Consumer,2023-02-25
+C0489,Customer 0489,Siem Reap,Consumer,2024-06-09
+C0490,Customer 0490,Siem Reap,Corporate,2023-12-24
+C0491,Customer 0491,Battambang,Corporate,2023-12-09
+C0492,Customer 0492,Battambang,Corporate,2023-09-22
+C0493,Customer 0493,Battambang,Corporate,2025-07-18
+C0494,Customer 0494,Phnom Penh,Consumer,2024-09-02
+C0495,Customer 0495,Kampong Cham,Small Business,2024-02-23
+C0496,Customer 0496,Siem Reap,Consumer,2023-07-25
+C0497,Customer 0497,Siem Reap,Corporate,2025-03-12
+C0498,Customer 0498,Battambang,Consumer,2025-06-07
+C0499,Customer 0499,Phnom Penh,Small Business,2023-02-02
+C0500,Customer 0500,Siem Reap,Consumer,2025-07-18

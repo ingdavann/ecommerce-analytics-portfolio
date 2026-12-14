@@ -1,0 +1,21 @@
+product_id,product_name,category,unit_price,unit_cost
+P001,Wireless Mouse,Electronics,39.44,30.38
+P002,Keyboard,Electronics,42.05,24.21
+P003,Headphones,Electronics,44.79,26.03
+P004,Monitor,Electronics,218.75,140.65
+P005,Webcam,Electronics,47.08,23.18
+P006,Desk Lamp,Home & Living,299.07,166.27
+P007,Storage Box,Home & Living,265.22,136.26
+P008,Water Bottle,Home & Living,287.83,139.33
+P009,Pillow,Home & Living,186.49,137.22
+P010,Chair,Home & Living,348.85,224.83
+P011,T-Shirt,Fashion,20.24,11.5
+P012,Backpack,Fashion,143.44,83.89
+P013,Sneakers,Fashion,116.76,69.17
+P014,Cap,Fashion,332.28,218.95
+P015,Jacket,Fashion,204.02,154.21
+P016,Notebook,Office Supplies,283.14,214.57
+P017,Pen Set,Office Supplies,63.77,36.94
+P018,Printer Paper,Office Supplies,342.63,191.41
+P019,Stapler,Office Supplies,177.03,106.01
+P020,File Organizer,Office Supplies,175.32,111.75
