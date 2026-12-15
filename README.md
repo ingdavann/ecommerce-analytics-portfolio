@@ -2,6 +2,9 @@
 
 An end-to-end Data Analytics portfolio project. It demonstrates data generation/ingestion, data quality checks, cleaning, exploratory analysis, SQL analytics, KPI design, and an interactive Streamlit dashboard.
 
+## Architecture
+![Architecture](docs/ecommerce_pipeline_aws.png)
+
 ## Business scenario
 An online retailer wants to understand revenue trends, product performance, customer behavior, and regional sales. The analyst turns transaction-level data into actionable recommendations.
 
